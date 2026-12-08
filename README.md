@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **This repository has moved to [github.com/gioelemo/EngiAI](https://github.com/gioelemo/EngiAI).**
+> The new repository holds the complete, maintained code, including the journal extension (training-code authoring benchmark and functional evaluator). This repository is an archived snapshot of the code accompanying the IDETC 2026 paper and is no longer updated.
+
 <p align="center">
 <img src="assets/logo_readme.png" align="center" width="50%"/>
 </p>
@@ -8,7 +12,7 @@
 [![Code style: Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![Checked with mypy](https://www.mypy-lang.org/static/mypy_badge.svg)](https://mypy-lang.org/)
 
-> ⚠️ **Status (2026-05-19):** This is a public snapshot of EngiAI accompanying the IDETC 2026 paper. The codebase is actively evolving in a private repository and will be made fully public as soon as the journal extension is published. For the smoothest experience, follow the demo setup in [README.demo.md](README.demo.md). The full version works but the RAG (MMORE) integration currently requires manual setup — official Docker images for RAG will be released soon.
+> **Status:** Archived snapshot accompanying the IDETC 2026 paper (2026-05-19). For the current code, use [gioelemo/EngiAI](https://github.com/gioelemo/EngiAI).
 
 EngiAI provides an AI-powered assistant for mechanical engineering design, integrating topology optimization, research retrieval, HPC simulation, and 3D printer control in a single conversational interface.
 
